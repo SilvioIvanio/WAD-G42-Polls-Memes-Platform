@@ -22,7 +22,7 @@ if ($databaseUrl) {
     define('DB_HOST', '127.0.0.1:3306');
     define('DB_NAME', 'campus_pulse');
     define('DB_USER', 'root');
-    define('DB_PASS', ''); // Your local MySQL password
+    define('DB_PASS', 'silvio10'); // Your local MySQL password
     // DSN for local MySQL connection
     define('DB_DSN', "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=utf8mb4");
 }
